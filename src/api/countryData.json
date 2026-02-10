@@ -1,0 +1,66 @@
+
+[
+  {
+    "id": 1,
+    "countryName": "India",
+    "capital": "New Delhi",
+    "population": "1.43 Billion",
+    "interestingFact": "India is the world’s largest democracy and has over 22 official languages."
+  },
+  {
+    "id": 2,
+    "countryName": "United States",
+    "capital": "Washington, D.C.",
+    "population": "331 Million",
+    "interestingFact": "The United States has no official national language."
+  },
+  {
+    "id": 3,
+    "countryName": "China",
+    "capital": "Beijing",
+    "population": "1.41 Billion",
+    "interestingFact": "China is home to the Great Wall, the longest wall in the world."
+  },
+  {
+    "id": 4,
+    "countryName": "Japan",
+    "capital": "Tokyo",
+    "population": "125 Million",
+    "interestingFact": "Japan has more vending machines than any other country."
+  },
+  {
+    "id": 5,
+    "countryName": "Germany",
+    "capital": "Berlin",
+    "population": "83 Million",
+    "interestingFact": "Germany’s Autobahn has highways with no speed limit."
+  },
+  {
+    "id": 6,
+    "countryName": "France",
+    "capital": "Paris",
+    "population": "67 Million",
+    "interestingFact": "France is the most visited country in the world."
+  },
+  {
+    "id": 7,
+    "countryName": "Brazil",
+    "capital": "Brasília",
+    "population": "214 Million",
+    "interestingFact": "Brazil contains most of the Amazon Rainforest."
+  },
+  {
+    "id": 8,
+    "countryName": "Australia",
+    "capital": "Canberra",
+    "population": "26 Million",
+    "interestingFact": "Australia has more kangaroos than people."
+  },
+  {
+    "id": 9,
+    "countryName": "Canada",
+    "capital": "Ottawa",
+    "population": "38 Million",
+    "interestingFact": "Canada has the longest coastline in the world."
+  }
+]
